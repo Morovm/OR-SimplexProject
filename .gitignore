@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.log
+.DS_Store
+Thumbs.db
+output/*
+!output/feasible_region.png
+!output/.gitkeep
